@@ -26,6 +26,7 @@
     "check:phase4:rls": "node scripts/check-phase4-live-rls.mjs"
   },
   "dependencies": {
+    "@next/third-parties": "^16.5.0",
     "@supabase/supabase-js": "^2.117.3",
     "@vercel/analytics": "^2.0.1",
     "next": "16.4.2",

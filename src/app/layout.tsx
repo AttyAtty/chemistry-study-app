@@ -1,3 +1,4 @@
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { Tutorial, TutorialLink } from "@/components/Tutorial";
 import { DataSettingsLink } from "@/components/DataSettingsLink";
 import { AccountRuntime } from "@/components/AccountRuntime";
@@ -45,6 +46,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const websiteSchema = { "@context": "https://schema.org", "@type": "WebSite", name: "Chemica", url: APP_ORIGIN, inLanguage: "ja-JP" };
   return <html lang="ja"><head><meta name="chemica-build" content={PWA_BUILD_ID} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema).replace(/</g, "\\u003c") }} /></head><body>
+    <GoogleAnalytics gaId="G-6XWYTNEFT9" />
     <ChemicaAnimatedBackground />
     <Header />
     <StorageNotice />
